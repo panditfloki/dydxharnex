@@ -1,18 +1,18 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/harnex-020/cover-mobile.png">
-    <img src="assets/harnex-020/cover.png" width="100%" alt="HarneX 0.2.0 for Apple silicon. Many agents. One workspace. Private preview.">
+    <img src="assets/harnex-020/cover.png" width="100%" alt="HarneX 0.2.0 for Apple silicon. Many agents. One workspace. Public beta.">
   </picture>
 </p>
 
 <p align="center">
   <strong>Run Claude Code and Codex in parallel. Review their work in one project chat.</strong><br>
-  HarneX 0.2.0 is a private preview for Macs with Apple silicon.<br>
-  <sub>Download 0.1 free from GitHub. Activation requires a DYDXFX licence.</sub>
+  HarneX 0.2.0 is a free public beta for Apple silicon Macs running macOS 13 or later.<br>
+  <sub>Updating from 0.1? Back up your chats first. The new workspace starts with a separate profile.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/panditfloki/dydxharnex/releases/download/v0.1.59/dydxHarneX-User-0.1.59-arm64.dmg"><img src="assets/harnex-020/mac.png" alt="Download Mac 0.1.59 for Apple silicon, DMG" width="218"></a>
+  <a href="https://github.com/panditfloki/dydxharnex/releases/download/v0.2.0/dydxHarneX-User-0.2.0-arm64.dmg"><img src="assets/harnex-020/mac.png" alt="Download Mac 0.2.0 for Apple silicon, DMG" width="218"></a>
   <a href="https://github.com/panditfloki/dydxharnex/releases/download/v0.1.55/dydxHarneX-User-0.1.55-Setup-x64.exe"><img src="assets/harnex-020/windows.png" alt="Download Windows 0.1.55 for Windows 11 x64, Setup" width="218"></a>
 </p>
 
@@ -25,7 +25,7 @@
 
 ## Project chats
 
-**Mac 0.2.0 preview** · Ask two agents to review the same dashboard. Here, Codex has finished checking the layout while Claude Code is still checking accessibility.
+**Mac 0.2.0 beta** · Ask two agents to review the same dashboard. Here, Codex has finished checking the layout while Claude Code is still checking accessibility.
 
 <p align="center">
   <a href="assets/harnex-020/projects.png">
@@ -44,7 +44,7 @@
 
 ## Handoffs
 
-**Mac 0.2.0 preview** · In a separate example, the test run needs your approval. While you decide, you can queue a review of the accessibility report.
+**Mac 0.2.0 beta** · In a separate example, the test run needs your approval. While you decide, you can queue a review of the accessibility report.
 
 In **Workflows → Add handoff**, select the accessibility task, choose **Review**, then pick a destination chat and provider.
 
@@ -63,29 +63,29 @@ Here the report goes to a new child chat under **Session notes**. Before queuing
 
 ## Downloads
 
-**0.2.0 is a private Mac preview.** There is no public 0.2 installer or automatic upgrade from 0.1. Keep your current installation and profile.
+**Mac 0.2.0 is a public beta.** Existing Mac users can select **Check for Updates → Update now**. Save your work and export your chats first. HarneX 0.2 opens a new local profile. Your 0.1 data stays on disk and is not imported automatically. If you rely on your old history, stay on [Mac 0.1.59](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.59) for now.
 
-Anyone can download the 0.1 installers from GitHub without paying. To activate the app, use the email address and licence key issued by DYDXFX. Model access is separate.
+The Mac beta is free. Sign in to your own AI providers. Their usage limits and charges apply. Windows 0.1.55 still requires a DYDXFX licence.
 
-- **[Mac 0.1.59 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.1.59/dydxHarneX-User-0.1.59-arm64.dmg)** for Apple silicon with macOS 12 or later. The app is ad hoc signed and has not been notarized by Apple. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.59)
+- **[Mac 0.2.0 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.2.0/dydxHarneX-User-0.2.0-arm64.dmg)** for Apple silicon with macOS 13 or later. The app is ad hoc signed and has not been notarized by Apple. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.2.0)
 - **[Windows 0.1.55 · Download Setup](https://github.com/panditfloki/dydxharnex/releases/download/v0.1.55/dydxHarneX-User-0.1.55-Setup-x64.exe)** for Windows 11 x64. This installer is unsigned. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.55)
 
-Mac 0.1.59 has known issues with saving, recovery and device settings. Read the [full list of limitations](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.59) before using it for important work.
+The Mac beta does not include hosted sync, team accounts or cloud backup. Provider login and project recovery still need wider testing.
 
 ## Install and update
 
 Save your work, quit HarneX and compare the file’s SHA-256 with the checksum for that exact release. If the values differ, stop. Keep operating system protections enabled.
 
 <details>
-<summary><strong>Mac · Install or update 0.1.59</strong></summary>
+<summary><strong>Mac · Install or update 0.2.0</strong></summary>
 
 ~~~sh
-shasum -a 256 ~/Downloads/dydxHarneX-User-0.1.59-arm64.dmg
+shasum -a 256 ~/Downloads/dydxHarneX-User-0.2.0-arm64.dmg
 ~~~
 
-Open the DMG, drag **dydxHarneX User** into **Applications** and eject the disk. Open the app and activate it with your issued licence. You can defer optional permissions until you need them.
+Open the DMG and drag **dydxHarneX User** into **Applications**. Eject the disk and open HarneX. Reopen your project folders. Under **Settings → Work → Providers**, sign in to the providers you use.
 
-On an existing 0.1 installation, use **Check for Updates** and check the offered version before restarting. If the updater cannot offer 0.1.59, save your work, quit the app and use the versioned DMG above. Keep your existing profile.
+For an in-app upgrade, save your work, choose **Check for Updates** and confirm **Update now**. Let active tasks finish before restarting. Older chats and active provider sessions do not transfer automatically.
 
 </details>
 
@@ -104,9 +104,9 @@ Run the versioned Setup file and follow the prompts. Open **dydxHarneX User** fr
 
 ## Data and access
 
-- **Projects** stay in the folders you open. Chats and settings use a local profile. The 0.2 preview does not import your 0.1 data.
+- **Projects** stay in the folders you open. Chats and settings use a local profile. The 0.2 beta does not import your 0.1 data.
 - **Providers** can receive prompts, relevant code and reports you share. In 0.2, sign in under **Settings → Work → Providers**. Each provider applies its own terms, usage limits and charges.
-- **Software licence.** This repository distributes HarneX release files. The software is proprietary and requires a separate licence. See the [licence notice](LICENSE).
+- **Software licence.** This repository hosts downloads. The Mac beta is free to use. Older 0.1 builds require activation. See the [licence notice](LICENSE).
 
 [Product website](https://www.dydxfx.com/harnex/) · [Privacy policy](https://www.dydxfx.com/harnex/privacy.html) · [Terms](https://www.dydxfx.com/harnex/terms.html)
 
