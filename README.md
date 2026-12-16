@@ -68,6 +68,7 @@ Here the report goes to a new child chat under **Session notes**. Before queuing
 The Mac beta is free. Sign in to your own AI providers. Their usage limits and charges apply. Windows 0.1.55 still requires a DYDXFX licence.
 
 - **[Mac 0.2.0 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.2.0/dydxHarneX-User-0.2.0-arm64.dmg)** for Apple silicon with macOS 13 or later. The app is ad hoc signed and has not been notarized by Apple. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.2.0)
+- **[Previous Mac 0.1.59 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.1.59/dydxHarneX-User-0.1.59-arm64.dmg)** for Apple silicon with macOS 12 or later. Requires activation. [Known issues and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.59)
 - **[Windows 0.1.55 · Download Setup](https://github.com/panditfloki/dydxharnex/releases/download/v0.1.55/dydxHarneX-User-0.1.55-Setup-x64.exe)** for Windows 11 x64. This installer is unsigned. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.55)
 
 The Mac beta does not include hosted sync, team accounts or cloud backup. Provider login and project recovery still need wider testing.
