@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/panditfloki/dydxharnex/releases/download/v0.2.1/dydxHarneX-User-0.2.1-arm64.dmg"><img src="assets/harnex-020/mac.png" alt="Download Mac 0.2.1 for Apple silicon, DMG" width="218"></a>
+  <a href="https://github.com/panditfloki/dydxharnex/releases/download/v0.2.1/HarneX-0.2.1-Mac-Installer-arm64.dmg"><img src="assets/harnex-020/mac.png" alt="Download Mac 0.2.1 for Apple silicon, DMG" width="218"></a>
   <a href="https://github.com/panditfloki/dydxharnex/releases/download/v0.1.55/dydxHarneX-User-0.1.55-Setup-x64.exe"><img src="assets/harnex-020/windows.png" alt="Download Windows 0.1.55 for Windows 11 x64, Setup" width="218"></a>
 </p>
 
@@ -67,7 +67,7 @@ Here the report goes to a new child chat under **Session notes**. Before queuing
 
 The Mac beta is free. Sign in to your own AI providers. Their usage limits and charges apply. Windows 0.1.55 still requires a DYDXFX licence.
 
-- **[Mac 0.2.1 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.2.1/dydxHarneX-User-0.2.1-arm64.dmg)** for Apple silicon with macOS 13 or later. The app is ad hoc signed and has not been notarized by Apple. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.2.1)
+- **[Mac 0.2.1 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.2.1/HarneX-0.2.1-Mac-Installer-arm64.dmg)** for Apple silicon with macOS 13 or later. The app is ad hoc signed and has not been notarized by Apple. [Installer SHA-256](https://github.com/panditfloki/dydxharnex/releases/download/v0.2.1/HarneX-0.2.1-Mac-Installer-arm64.dmg.sha256) · [Release notes](https://github.com/panditfloki/dydxharnex/releases/tag/v0.2.1)
 - **[Previous Mac 0.1.59 · Download DMG](https://github.com/panditfloki/dydxharnex/releases/download/v0.1.59/dydxHarneX-User-0.1.59-arm64.dmg)** for Apple silicon with macOS 12 or later. Requires activation. [Known issues and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.59)
 - **[Windows 0.1.55 · Download Setup](https://github.com/panditfloki/dydxharnex/releases/download/v0.1.55/dydxHarneX-User-0.1.55-Setup-x64.exe)** for Windows 11 x64. This installer is unsigned. [Release notes and checksums](https://github.com/panditfloki/dydxharnex/releases/tag/v0.1.55)
 
@@ -81,10 +81,16 @@ Save your work, quit HarneX and compare the file’s SHA-256 with the checksum f
 <summary><strong>Mac · Install or update 0.2.1</strong></summary>
 
 ~~~sh
-shasum -a 256 ~/Downloads/dydxHarneX-User-0.2.1-arm64.dmg
+shasum -a 256 ~/Downloads/HarneX-0.2.1-Mac-Installer-arm64.dmg
 ~~~
 
-Open the DMG and drag **dydxHarneX User** into **Applications**. Eject the disk and open HarneX. Reopen your project folders. Under **Settings → Work → Providers**, sign in to the providers you use.
+The updated installer has its own [SHA-256](https://github.com/panditfloki/dydxharnex/releases/download/v0.2.1/HarneX-0.2.1-Mac-Installer-arm64.dmg.sha256). The signed `SHA256SUMS` covers the earlier disk images and updater ZIPs. Check that the hash above matches this value.
+
+`d51362a28070135bf411505c4a3981485072793ce08cda06747acaff64421cdb`
+
+Open the DMG and drag **dydxHarneX User** into **Applications**. If Finder says the item already exists, quit the User app, move the previous User app into an empty backup folder, then copy the new one. Keep the backup until you confirm the new version works.
+
+Eject the disk and open HarneX from **Applications**. Reopen your project folders. Under **Settings → Work → Providers**, sign in to the providers you use.
 
 For an in-app upgrade, save your work and choose **Check for Updates**. Let active tasks finish before restarting. 0.2.0 may reveal the verified download for manual replacement. Keep your existing 0.2 profile; do not delete app data. Chats from 0.1 are not imported automatically.
 
